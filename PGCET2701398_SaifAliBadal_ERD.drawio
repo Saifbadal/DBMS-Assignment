@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.nets">
+  <diagram name="CampusBites ERD" id="0ZATUS8Ps7ySgnNJTbAh">
+    <mxGraphModel dx="1613" dy="869" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Restaurant&lt;br&gt;&lt; hr&gt;restaurant_id (PK)&lt;br&gt;name&lt;br&gt;campus_location&lt;br&gt;phone" vertex="1">
+          <mxGeometry height="130" width="230" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="MenuItem&lt;br&gt;&lt;hr&gt;menu_item_id (PK)&lt;br&gt;name&lt;br&gt;price&lt;br&gt;category" vertex="1">
+          <mxGeometry height="150" width="230" x="570" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Customer&lt;br&gt;&lt;hr&gt;customer_id (PK)&lt;br&gt;name&lt;br&gt;email (unique)&lt;br&gt;phone" vertex="1">
+          <mxGeometry height="150" width="230" x="80" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Address&lt;br&gt;&lt;hr&gt;address_id (PK)&lt;br&gt;address_type&lt;br&gt;address_details" vertex="1">
+          <mxGeometry height="130" width="230" x="570" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Order&lt;br&gt;&lt; hr&gt;order_id (PK)&lt;br&gt;order_date&lt;br&gt;order_time&lt;br&gt;status" vertex="1">
+          <mxGeometry height="170" width="240" x="1120" y="400" as ="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-6" parent="1" style="rounded=0;double=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="OrderItem (WEAK ENTITY)&lt;br&gt;&lt;hr&gt;line_number (partial key)&lt;br&gt;quantity&lt;br&gt;price_at_that_time" vertex="1">
+          <mxGeometry height="160" width="250" x="1690" y="400" as ="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Rider&lt;br&gt;&lt;hr&gt;rider_id (PK)&lt;br&gt;name&lt;br&gt;phone&lt;br&gt;licence_number (unique)" vertex="1">
+          <mxGeometry height="140" width="230" x="1120" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Payment&lt;br&gt;&lt;hr&gt;payment_id (PK)&lt;br&gt;amount&lt;br&gt;method&lt;br&gt;status" vertex="1">
+          <mxGeometry height="130" width="230" x="1690" y="100" as "geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="Rating&lt;br&gt;&lt;hr&gt;rating_id (PK)&lt;br&gt;stars (1–5)&lt;br&gt;comment (optional)" vertex="1">
+          <mxGeometry height="140" width="230" x="1690" y="800" as "geometry" />
+        </mxCell>
+        <mxCell id="8_7_yUyA-NbLg29YIIgG-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="PromoCode&lt;br&gt;&lt; hr&gt;promo_code_id (PK)&lt;br&gt;code (unique)&lt;br&gt;discount_details" vertex="1">
+          <mxGeometry height="130" width="230" x="80" y="1120" as ="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
